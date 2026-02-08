@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ayush Mittal | Developer Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;600;700&display=swap');
+        
+        body { 
+            font-family: 'Space Grotesk', sans-serif; 
+            scroll-behavior: smooth;
+            background-color: #050505;
+        }
+
+        .glass-card {
+            background: rgba(255, 255, 255, 0.03);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            transition: all 0.3s ease;
+        }
+
+        .glass-card:hover {
+            border: 1px solid rgba(59, 130, 246, 0.5);
+            transform: translateY(-5px);
+        }
+
+        .text-gradient {
+            background: linear-gradient(to right, #60a5fa, #a855f7);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .neon-border {
+            box-shadow: 0 0 15px rgba(59, 130, 246, 0.2);
+        }
+    </style>
+</head>
+<body class="text-gray-200">
+
+    <header class="h-screen flex flex-col items-center justify-center text-center px-4 relative overflow-hidden">
+        <div class="absolute top-1/4 left-1/4 w-64 h-64 bg-blue-600 rounded-full filter blur-[120px] opacity-20"></div>
+        <div class="absolute bottom-1/4 right-1/4 w-64 h-64 bg-purple-600 rounded-full filter blur-[120px] opacity-20"></div>
+
+        <h1 class="text-lg md:text-xl tracking-widest text-blue-400 uppercase mb-4 animate__animated animate__fadeIn">
+            Welcome to my Portfolio
+        </h1>
+        
+        <div class="animate__animated animate__zoomIn">
+            <h2 class="text-5xl md:text-7xl font-bold mb-6">
+                Hi, I'm <span class="text-gradient">Ayush Mittal</span>
+            </h2>
+            <p class="max-w-xl mx-auto text-gray-400 text-lg md:text-xl leading-relaxed">
+                B.Tech Student • Problem Solver • Python Enthusiast <br>
+            </p>
+        </div>
+
+        <div class="mt-10 flex gap-4 animate__animated animate__fadeInUp animate__delay-1s">
+            <a href="#projects" class="px-8 py-3 bg-blue-600 hover:bg-blue-700 text-white rounded-full font-medium transition neon-border">View Work</a>
+            <a href="#contact" class="px-8 py-3 border border-gray-700 hover:bg-gray-800 rounded-full font-medium transition">Contact Me</a>
+        </div>
+    </header>
+
+    <section id="about" class="py-24 px-6 max-w-6xl mx-auto">
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+            <div>
+                <h3 class="text-3xl font-bold mb-6 text-gradient">The Toolkit</h3>
+                <div class="grid grid-cols-2 gap-4">
+                    <div class="glass-card p-4 rounded-xl text-center">
+                        <p class="font-bold text-blue-400">Languages</p>
+                        <p class="text-sm text-gray-400">C, Python, HTML5, CSS3</p>
+                    </div>
+                    <div class="glass-card p-4 rounded-xl text-center">
+                        <p class="font-bold text-blue-400">Design</p>
+                        <p class="text-sm text-gray-400">Fusion 360 (3D Modeling)</p>
+                    </div>
+                    <div class="glass-card p-4 rounded-xl text-center">
+                        <p class="font-bold text-blue-400">Soft Skills</p>
+                        <p class="text-sm text-gray-400">Leadership Quality</p>
+                    </div>
+                    <div class="glass-card p-4 rounded-xl text-center">
+                        <p class="font-bold text-blue-400">Concepts</p>
+                        <p class="text-sm text-gray-400">Data Structures (DS)</p>
+                    </div>
+                </div>
+            </div>
+            <div class="space-y-4">
+                <h3 class="text-3xl font-bold mb-6">About Me</h3>
+                <p class="text-gray-400 leading-relaxed">
+                    I am a B.Tech student with a deep focus on logical problem-solving. After learning <b>C programming and Data Structures</b>, I am now pivoting into <b>Python</b> development. 
+                </p>
+                <p class="text-gray-400 leading-relaxed">
+                    Beyond coding, I have experience in <b>Fusion 360</b> for precision design and a natural <b>Leadership quality</b> that helps me drive group projects and collaborative efforts effectively.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="py-24 bg-[#080808]">
+        <div class="max-w-6xl mx-auto px-6">
+            <h2 class="text-4xl font-bold mb-12 text-center">Featured <span class="text-blue-500">Project</span></h2>
+            <div class="glass-card p-8 rounded-3xl overflow-hidden relative group">
+                <div class="flex flex-col md:flex-row gap-10">
+                    <div class="md:w-1/2">
+                        <div class="bg-gradient-to-br from-blue-500/20 to-purple-500/20 h-64 rounded-2xl flex items-center justify-center border border-white/5">
+                            <span class="text-5xl">🤝</span>
+                        </div>
+                    </div>
+                    <div class="md:w-1/2 flex flex-col justify-center">
+                        <h3 class="text-3xl font-bold mb-2 text-white">TradeSmarts</h3>
+                        <p class="text-blue-400 font-medium mb-4 italic text-sm">Student Skill-Swapping Marketplace</p>
+                        <p class="text-gray-400 mb-6">
+                            Developed a web-based marketplace to facilitate skill exchange among students. 
+                            The platform solves the problem of peer-to-peer learning by connecting students who want to trade expertise.
+                        </p>
+                        <ul class="mb-6 space-y-2 text-sm text-gray-500">
+                            <li>• Tech Stack: HTML5, CSS, JavaScript</li>
+                            <li>• Key Achievement: Implemented a fully responsive design and intuitive UI for seamless student interaction.</li>
+                        </ul>
+                        <div class="flex gap-4">
+                            <a href="https://github.com/AYUSH-0567" class="text-sm font-bold text-blue-400 hover:underline">View Code →</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-24 px-6 max-w-6xl mx-auto">
+        <h2 class="text-3xl font-bold mb-10 border-l-4 border-blue-500 pl-4">Badges & Certifications</h2>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+            <div class="glass-card p-6 rounded-2xl flex items-center gap-4">
+                <div class="text-3xl">☁️</div>
+                <div>
+                    <h4 class="font-bold">AWS Certified</h4>
+                    <p class="text-xs text-gray-500">Cloud Fundamentals</p>
+                </div>
+            </div>
+            <div class="glass-card p-6 rounded-2xl flex items-center gap-4">
+                <div class="text-3xl">🏢</div>
+                <div>
+                    <h4 class="font-bold">Infosys Certified</h4>
+                    <p class="text-xs text-gray-500">Software Development Excellence</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer id="contact" class="py-20 bg-black border-t border-white/5 px-6">
+        <div class="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-12">
+            <div>
+                <h4 class="text-xl font-bold mb-6 text-white">Contact</h4>
+                <p class="text-gray-400 mb-2">ayushmittal2006g@gmail.com</p>
+                <p class="text-gray-400">+91 7988258859</p>
+            </div>
+            <div>
+                <h4 class="text-xl font-bold mb-6 text-white">Socials</h4>
+                <div class="flex flex-col space-y-3">
+                    <a href="https://github.com/AYUSH-0567" class="text-gray-400 hover:text-blue-400 transition">GitHub</a>
+                    <a href="https://www.linkedin.com/in/ayush-mittal-3395893ab/" class="text-gray-400 hover:text-blue-400 transition">LinkedIn</a>
+                    <a href="https://leetcode.com/u/ayush_mittal__/" class="text-gray-400 hover:text-blue-400 transition">LeetCode</a>
+                </div>
+            </div>
+            <div>
+                <h4 class="text-xl font-bold mb-6 text-white">Location</h4>
+                <p class="text-gray-400">Panipat, Haryana</p>
+                <p class="text-gray-500 text-xs mt-2 uppercase tracking-widest">Available for Internships</p>
+            </div>
+        </div>
+        <div class="text-center mt-20 text-gray-600 text-sm">
+            &copy; 2024 Ayush Mittal • Built with Passion
+        </div>
+    </footer>
+
+</body>
+</html>
